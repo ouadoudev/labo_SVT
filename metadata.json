@@ -1,6 +1,4 @@
 {
   "name": "Laboratoire Virtuel de Volcanologie – SVT 2AC",
-  "description": "Laboratoire virtuel interactif de géologie (SVT 2AC) modélisant le magmatisme, la viscosité, le dégazage, les éruptions effusives et explosives, et l'observation microscopique des roches volcaniques.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "description": "Laboratoire virtuel interactif de géologie (SVT 2AC) modélisant le magmatisme, la viscosité, le dégazage, les éruptions effusives et explosives, et l'observation microscopique des roches volcaniques."
 }
